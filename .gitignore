@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Local credentials and captured browser data
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.pfx
+credentials.json
+secrets.json
+*.log
+*.har
+
+# Local development and release artifacts
+/outputs/
+/desktop-bot-*/
+/desktop-opencode-backup-*/
+/release-check/
+/opencode-check/
+/whisper-model-check/
+/ext_inspect/
+/course-public.html
+/moodle-activity.php
+/moodle-confirm.js
+/moodle-renderer.php
+/whisper-*.mp4
+/whisper-*.wav
+/whisper-*.flac
+*.crx
+*.zip
